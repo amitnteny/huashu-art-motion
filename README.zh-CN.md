@@ -8,7 +8,7 @@
 
 让你的coding agent，把艺术风格写成会动的画。
 
-36种艺术风格 · 9种解说语法 · 8种参数化片段 · 口播整片参考代码
+37种艺术风格 · 9种解说语法 · 8种参数化片段 · 口播整片参考代码
 
 ```sh
 npx skills add alchaincyf/huashu-art-motion
@@ -101,7 +101,7 @@ Claude Code 的像素吉祥物 Clawd 从保安电脑的终端里蹦出来，打�
 | 你说 | 它做 |
 |---|---|
 | 「复刻这个动画」「拆一下这段」 | 先跑拆解脚本量出转场、节拍网格、每段运动热图，再按机制用代码复刻 |
-| 「做个梵高／莫奈／包豪斯那种的动画」 | 先设计一帧，再让它动起来；36张风格配方卡当起点 |
+| 「做个梵高／莫奈／包豪斯那种的动画」 | 先设计一帧，再让它动起来；37张风格配方卡当起点 |
 | 「用我的口播做一段艺术动画」 | 镜头表 → 定风格 → 世界画布加镜头 → 输出一条画面轨 |
 | 「做一个人穿过一幅幅名画的片子」 | 长卷骨架：每个世界一个段文件，主角一路往右走，跨边界换画风，镜头只进不退 |
 | 「做解说视频的动画段」 | 按口播选语法，喂一份 JSON，出一段时长精确到帧的片段（横竖屏、可透明底） |
@@ -228,5 +228,11 @@ MIT License © [花叔 Huashu](https://github.com/alchaincyf)
 ## 第36种：Rick & Morty风格
 
 新增[风格配方](references/风格配方/37_rick_morty.md)与[可复制示例](scripts/engine/reference_films/rick_morty/index.html)：离线预览、拖时间、可控目光/眨眼/端杯/猫跳动和逐帧视频导出。内部ID是37_rick_morty（36_picasso_blue已占用）。这是独立SVG管线；上方35格历史总览和Canvas gallery不包含本例。下载后打开示例HTML即可预览，导出命令见配方。
+
+## 第37种：灯下绘本（57_lamplit_storybook）
+
+<img src="assets/showcase/lamplit-storybook.jpg" alt="灯下绘本：擦灯塔灯的人、月下红船与鲸鱼、厨房里的水壶" width="100%" />
+
+扁平外形、全表面纹理、一盏暖灯对着青蓝夜色，镜头不停，换场只靠钻进同一种颜色。[风格配方](references/风格配方/57_lamplit_storybook.md)附[独立SVG小库与12秒循环示范](scripts/engine/reference_films/lamplit_storybook/index.html)，打开即可离线预览，导出命令见配方。
 
 **花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-art-motion)

@@ -330,7 +330,7 @@ class FlatStyleCharacters(unittest.TestCase):
         return [i for i in issues if i[0] == SL.RED and i[1] == "⑭角色"]
 
     def test_explicit_flat_svg_routes(self):
-        for style in ("52_south_park 南方公园式数字剪纸", "37_rick_morty Rick & Morty式平面卡通"):
+        for style in ("52_south_park 南方公园式数字剪纸", "37_rick_morty Rick & Morty式平面卡通", "57_lamplit_storybook 灯下绘本"):
             with self.subTest(style=style):
                 self.assertFalse(self.role_errors(style, "原创语义SVG纸片角色"))
 
